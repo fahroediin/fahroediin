@@ -29,5 +29,5 @@ for it when it actually earns its place, and keep things simple when it doesn't.
 ### Daily Motivation
 
 <!-- QUOTE-START -->
-> "He who knows how to wait need make no concessions." — **Sigmund Freud**
+> "Absurdity is the ecstasy of intellectualism." — **Criss Jami**
 <!-- QUOTE-END -->
