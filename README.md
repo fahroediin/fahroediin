@@ -29,5 +29,5 @@ for it when it actually earns its place, and keep things simple when it doesn't.
 ### Daily Motivation
 
 <!-- QUOTE-START -->
-> "Absurdity is the ecstasy of intellectualism." — **Criss Jami**
+> "The greatest value of a picture is when it forces us to notice what we never expected to see." — **John Tukey**
 <!-- QUOTE-END -->
