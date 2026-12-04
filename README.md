@@ -29,5 +29,5 @@ for it when it actually earns its place, and keep things simple when it doesn't.
 ### Daily Motivation
 
 <!-- QUOTE-START -->
-> "The greatest value of a picture is when it forces us to notice what we never expected to see." — **John Tukey**
+> "He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all." — **Miguel de Cervantes**
 <!-- QUOTE-END -->
