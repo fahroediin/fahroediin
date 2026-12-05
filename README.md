@@ -29,5 +29,5 @@ for it when it actually earns its place, and keep things simple when it doesn't.
 ### Daily Motivation
 
 <!-- QUOTE-START -->
-> "He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all." — **Miguel de Cervantes**
+> "From morning till night, we should never rely on a single thing." — **Huang Po**
 <!-- QUOTE-END -->
