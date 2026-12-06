@@ -29,5 +29,5 @@ for it when it actually earns its place, and keep things simple when it doesn't.
 ### Daily Motivation
 
 <!-- QUOTE-START -->
-> "From morning till night, we should never rely on a single thing." — **Huang Po**
+> "A leader leads by example, not by force." — **Sun Tzu**
 <!-- QUOTE-END -->
