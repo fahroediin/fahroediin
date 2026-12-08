@@ -29,5 +29,5 @@ for it when it actually earns its place, and keep things simple when it doesn't.
 ### Daily Motivation
 
 <!-- QUOTE-START -->
-> "A leader leads by example, not by force." — **Sun Tzu**
+> "Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service." — **Earl Nightingale**
 <!-- QUOTE-END -->
