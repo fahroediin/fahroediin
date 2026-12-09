@@ -29,5 +29,5 @@ for it when it actually earns its place, and keep things simple when it doesn't.
 ### Daily Motivation
 
 <!-- QUOTE-START -->
-> "Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service." — **Earl Nightingale**
+> "Stop wasting time defending your problems and work on addressing them instead." — **Celestine Chua**
 <!-- QUOTE-END -->
