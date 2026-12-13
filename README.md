@@ -29,5 +29,5 @@ for it when it actually earns its place, and keep things simple when it doesn't.
 ### Daily Motivation
 
 <!-- QUOTE-START -->
-> "If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes." — **Andrew Carnegie**
+> "To become what you are not, behave as you do not." — **T.S. Eliot**
 <!-- QUOTE-END -->
