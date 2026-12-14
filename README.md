@@ -29,5 +29,5 @@ for it when it actually earns its place, and keep things simple when it doesn't.
 ### Daily Motivation
 
 <!-- QUOTE-START -->
-> "To become what you are not, behave as you do not." — **T.S. Eliot**
+> "A goal is a dream with a deadline." — **Napoleon Hill**
 <!-- QUOTE-END -->
