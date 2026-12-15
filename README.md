@@ -29,5 +29,5 @@ for it when it actually earns its place, and keep things simple when it doesn't.
 ### Daily Motivation
 
 <!-- QUOTE-START -->
-> "A goal is a dream with a deadline." — **Napoleon Hill**
+> "You are not only responsible for what you say, but also for what you do not say." — **Martin Luther**
 <!-- QUOTE-END -->
