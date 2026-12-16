@@ -29,5 +29,5 @@ for it when it actually earns its place, and keep things simple when it doesn't.
 ### Daily Motivation
 
 <!-- QUOTE-START -->
-> "You are not only responsible for what you say, but also for what you do not say." — **Martin Luther**
+> "A dream you dream alone is only a dream. A dream you dream together is reality." — **Yoko Ono**
 <!-- QUOTE-END -->
