@@ -29,5 +29,5 @@ for it when it actually earns its place, and keep things simple when it doesn't.
 ### Daily Motivation
 
 <!-- QUOTE-START -->
-> "Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy." — **Robert Kiyosaki**
+> "Start the day with love, spend the day with love, fill the day with love and end the day with love." — **Sathya Sai Baba**
 <!-- QUOTE-END -->
