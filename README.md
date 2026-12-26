@@ -15,5 +15,5 @@
 ### Daily Motivation
 
 <!-- QUOTE-START -->
-> "Change is hardest at the beginning, messiest in the middle and best at the end." — **Robin Sharma**
+> "Preoccupied with a single leaf you won't see the tree." — **Unknown**
 <!-- QUOTE-END -->
