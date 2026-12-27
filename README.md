@@ -15,5 +15,5 @@
 ### Daily Motivation
 
 <!-- QUOTE-START -->
-> "Preoccupied with a single leaf you won't see the tree." — **Unknown**
+> "It's your life-but only if you make it so." — **Eleanor Roosevelt**
 <!-- QUOTE-END -->
