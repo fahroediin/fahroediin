@@ -15,5 +15,5 @@
 ### Daily Motivation
 
 <!-- QUOTE-START -->
-> "It's your life-but only if you make it so." — **Eleanor Roosevelt**
+> "The difference between winning and losing is most often not quitting." — **Walt Disney**
 <!-- QUOTE-END -->
