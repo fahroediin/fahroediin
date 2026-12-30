@@ -15,5 +15,5 @@
 ### Daily Motivation
 
 <!-- QUOTE-START -->
-> "The difference between winning and losing is most often not quitting." — **Walt Disney**
+> "Failure is feedback. Learn from it and move on." — **Jack Butcher**
 <!-- QUOTE-END -->
